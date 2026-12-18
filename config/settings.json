@@ -1,0 +1,12 @@
+{
+  "allowed_domains": [
+    "example.org"
+  ],
+  "timeout_seconds": 15,
+  "request_delay_seconds": 2,
+  "max_response_bytes": 5000000,
+  "benchmark_rows": 45000,
+  "random_seed": 21,
+  "output_dir": "outputs",
+  "user_agent": "StudentAttendanceTableResearch/1.0 (educational project)"
+}
